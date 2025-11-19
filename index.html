@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College & Cutoff Predictor</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root { --primary: #2563eb; --bg: #f3f4f6; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 2rem 0; }
+        .main-wrapper { width: 100%; max-width: 600px; }
+        .tabs { display: flex; border-bottom: 2px solid #ddd; margin-bottom: -1px; }
+        .tab-button { padding: 1rem 1.5rem; border: none; background: transparent; font-size: 1.1rem; font-weight: 600; color: #777; cursor: pointer; border-bottom: 4px solid transparent; }
+        .tab-button.active { color: var(--primary); border-bottom-color: var(--primary); }
+        .container { background: white; padding: 2rem; border-radius: 0 0 1rem 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .form-group { margin-bottom: 1rem; }
+        label { display: block; margin-bottom: 0.5rem; color: #555; font-weight: 600; }
+        select, input { width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 0.5rem; box-sizing: border-box; }
+        button { width: 100%; background: var(--primary); color: white; padding: 0.75rem; border: none; border-radius: 0.5rem; font-size: 1rem; cursor: pointer; transition: 0.2s; margin-top: 1rem;}
+        button:hover { background: #1d4ed8; }
+        .result-box { margin-top: 1.5rem; padding: 1rem; background: #eff6ff; border-radius: 0.5rem; display: none; border-left: 4px solid var(--primary); }
+        .year-group { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    </style>
+</head>
+<body>
+
+<div class="main-wrapper">
+    <div class="tabs">
+        <button class="tab-button active" onclick="showTab('CollegePredictor')">🎓 College Predictor</button>
+        <button class="tab-button" onclick="showTab('CutoffPredictor')">📈 Cutoff Predictor</button>
+    </div>
+
+    <div id="CollegePredictor" class="container tab-content">
+        <div class="form-group">
+            <label>State</label>
+            <select id="college-state"><option value="">Loading...</option></select>
+        </div>
+        <div class="form-group">
+            <label>Mode</label>
+            <select id="college-mode">
+                <option value="JEE">JEE Mains</option>
+                <option value="Boards">Class 12th Boards</option>
+                <option value="Entrance">State Entrance</option>
+            </select>
+        </div>
+        <div class="form-group"><label>12th %</label><input type="number" id="college-marks" placeholder="95.5"></div>
+        <div class="form-group"><label>JEE Rank</label><input type="number" id="college-rank" placeholder="45000"></div>
+        <button onclick="predictCollege()">Predict College</button>
+        <div id="college-result" class="result-box">
+            <strong>Best Match:</strong> <span id="cp-text"></span><br>
+            <small id="cp-alt"></small>
+        </div>
+    </div>
+
+    <div id="CutoffPredictor" class="container tab-content" style="display:none;">
+        <div class="form-group">
+            <label>College Name</label>
+            <select id="cutoff-college"><option value="">Loading...</option></select>
+        </div>
+        <div class="form-group">
+            <label>Admission Mode</label>
+            <select id="cutoff-mode"><option value="">Loading...</option></select>
+        </div>
+        <div class="form-group year-group">
+            <div><label>Start Year</label><input type="number" id="start-year" value="2026"></div>
+            <div><label>End Year</label><input type="number" id="end-year" value="2028"></div>
+        </div>
+        <button id="cutoff-btn" onclick="predictCutoff()">Predict & Graph</button>
+        
+        <div style="margin-top: 20px;">
+            <canvas id="cutoffChart"></canvas>
+        </div>
+
+        <div id="cutoff-result" class="result-box">
+            <ul id="cutoff-list" style="padding-left: 20px;"></ul>
+        </div>
+    </div>
+</div>
+
+<script>
+    const API_URL = "http://127.0.0.1:8000";
+    let chartInstance = null;
+
+    function showTab(id) {
+        document.querySelectorAll('.tab-content').forEach(t => t.style.display = 'none');
+        document.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+        document.getElementById(id).style.display = 'block';
+        event.target.classList.add('active');
+    }
+
+    window.onload = async () => {
+        // Load College Data
+        fetch(`${API_URL}/states`).then(r=>r.json()).then(d => populate('college-state', d.states));
+        // Load Cutoff Data
+        fetch(`${API_URL}/init-data`).then(r=>r.json()).then(d => {
+            populate('cutoff-college', d.colleges);
+            populate('cutoff-mode', d.modes);
+        });
+    };
+
+    function populate(id, list) {
+        const sel = document.getElementById(id);
+        sel.innerHTML = '<option value="">-- Select --</option>';
+        list.forEach(i => sel.innerHTML += `<option value="${i}">${i}</option>`);
+    }
+
+    async function predictCollege() {
+        const payload = {
+            state: document.getElementById('college-state').value,
+            admission_mode: document.getElementById('college-mode').value,
+            marks_12th: document.getElementById('college-marks').value || null,
+            jee_rank: document.getElementById('college-rank').value || null
+        };
+        const res = await fetch(`${API_URL}/predict`, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)});
+        const data = await res.json();
+        document.getElementById('cp-text').innerText = data.predicted_college;
+        document.getElementById('cp-alt').innerText = "Alternatives: " + data.top_3_alternatives.slice(1).join(", ");
+        document.getElementById('college-result').style.display = 'block';
+    }
+
+    async function predictCutoff() {
+        const btn = document.getElementById('cutoff-btn');
+        btn.innerText = "Thinking..."; btn.disabled = true;
+
+        const payload = {
+            college_name: document.getElementById('cutoff-college').value,
+            admission_mode: document.getElementById('cutoff-mode').value,
+            start_year: parseInt(document.getElementById('start-year').value),
+            end_year: parseInt(document.getElementById('end-year').value)
+        };
+
+        try {
+            const res = await fetch(`${API_URL}/predict-cutoff`, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)});
+            if(!res.ok) throw new Error(await res.text());
+            const data = await res.json();
+
+            // 1. Render List
+            const list = document.getElementById('cutoff-list');
+            list.innerHTML = '';
+            data.predicted.forEach(p => list.innerHTML += `<li><strong>${p.year}:</strong> ${p.cutoff}%</li>`);
+            document.getElementById('cutoff-result').style.display = 'block';
+
+            // 2. Render Chart
+            renderChart(data.historical, data.predicted);
+
+        } catch(e) { alert(e.message); }
+        btn.innerText = "Predict & Graph"; btn.disabled = false;
+    }
+
+    function renderChart(historical, predicted) {
+        const ctx = document.getElementById('cutoffChart').getContext('2d');
+        if (chartInstance) chartInstance.destroy();
+
+        // Combine data
+        const fullData = [...historical, ...predicted];
+        const labels = fullData.map(d => d.year);
+        const values = fullData.map(d => d.cutoff);
+        
+        // Calculate split point for colors
+        const splitIndex = historical.length - 1;
+
+        chartInstance = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Cutoff Percentage',
+                    data: values,
+                    borderColor: 'rgb(37, 99, 235)',
+                    tension: 0.1,
+                    segment: {
+                        // Dashed line for predicted part
+                        borderDash: ctx => ctx.p0DataIndex >= splitIndex ? [6, 6] : undefined,
+                        borderColor: ctx => ctx.p0DataIndex >= splitIndex ? 'rgb(220, 38, 38)' : 'rgb(37, 99, 235)'
+                    }
+                }]
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Predictor AI</title>
+    <style>
+        :root { --primary: #2563eb; --bg: #f3f4f6; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+        .container { background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 400px; }
+        h2 { color: #333; text-align: center; margin-bottom: 1.5rem; }
+        .form-group { margin-bottom: 1rem; }
+        label { display: block; margin-bottom: 0.5rem; color: #555; font-weight: 600; }
+        select, input { width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 0.5rem; box-sizing: border-box; }
+        button { width: 100%; background: var(--primary); color: white; padding: 0.75rem; border: none; border-radius: 0.5rem; font-size: 1rem; cursor: pointer; transition: 0.2s; }
+        button:hover { background: #1d4ed8; }
+        #result { margin-top: 1.5rem; padding: 1rem; background: #eff6ff; border-radius: 0.5rem; display: none; border-left: 4px solid var(--primary); }
+        .alt-list { font-size: 0.85rem; color: #666; margin-top: 0.5rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>🎓 College Predictor</h2>
+    
+    <div class="form-group">
+        <label>State</label>
+        <select id="state">
+            <option value="">Loading states...</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Primary Mode</label>
+        <select id="mode">
+            <option value="JEE">JEE Mains</option>
+            <option value="Boards">Class 12th Boards</option>
+            <option value="Entrance">State/University Entrance</option>
+            <option value="BITSAT">BITSAT</option>
+            <option value="VITEEE">VITEEE</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>12th Percentage (Optional)</label>
+        <input type="number" id="marks" placeholder="e.g. 95.5" step="0.1" min="0" max="100">
+    </div>
+
+    <div class="form-group">
+        <label>JEE Rank (Optional)</label>
+        <input type="number" id="rank" placeholder="e.g. 45000">
+    </div>
+
+    <button onclick="predict()">Predict College</button>
+
+    <div id="result">
+        <strong>Best Match:</strong> <span id="prediction-text"></span>
+        <div class="alt-list" id="alt-text"></div>
+    </div>
+</div>
+
+<script>
+    const API_URL = "http://127.0.0.1:8000";
+
+    // Load States on Startup
+    window.onload = async () => {
+        try {
+            const res = await fetch(`${API_URL}/states`);
+            const data = await res.json();
+            const stateSelect = document.getElementById('state');
+            stateSelect.innerHTML = '';
+            data.states.forEach(state => {
+                let option = document.createElement('option');
+                option.value = state;
+                option.text = state;
+                stateSelect.appendChild(option);
+            });
+        } catch (err) {
+            console.error("Error loading states:", err);
+            document.getElementById('state').innerHTML = '<option>Error connecting to backend</option>';
+        }
+    };
+
+    async function predict() {
+        const btn = document.querySelector('button');
+        const resultDiv = document.getElementById('result');
+        
+        btn.textContent = "Analyzing...";
+        btn.disabled = true;
+
+        const payload = {
+            state: document.getElementById('state').value,
+            admission_mode: document.getElementById('mode').value,
+            marks_12th: document.getElementById('marks').value ? parseFloat(document.getElementById('marks').value) : null,
+            jee_rank: document.getElementById('rank').value ? parseFloat(document.getElementById('rank').value) : null
+        };
+
+        try {
+            const res = await fetch(`${API_URL}/predict`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload)
+            });
+
+            const data = await res.json();
+            
+            document.getElementById('prediction-text').textContent = data.predicted_college;
+            document.getElementById('alt-text').textContent = "Alternatives: " + data.top_3_alternatives.slice(1).join(", ");
+            resultDiv.style.display = 'block';
+
+        } catch (err) {
+            alert("Prediction failed. Is the backend running?");
+            console.error(err);
+        } finally {
+            btn.textContent = "Predict College";
+            btn.disabled = false;
+        }
+    }
+</script>
+
+</body>
+</html> -->

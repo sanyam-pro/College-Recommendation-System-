@@ -1,0 +1,101 @@
+Rank_Tier,College_Name,State,Admission_Mode,Avg_Class_12_Cutoff_Percent(CSE/Core),Avg_JEE_Mains_Rank_Cutoff(CSE/Core),Notes
+1,BITS Pilani (Pilani/Goa/Hyd),Rajasthan,BITSAT Only,N/A,N/A,Strictly entrance based. 12th marks only for eligibility (75%).
+2,IIIT Hyderabad,Telangana,JEE Mains / UGEE,N/A,1000 - 4000,No board mark admission. Top tier private institute.
+3,VIT University (Vellore),Tamil Nadu,VITEEE,N/A,N/A,Admission based purely on VITEEE Rank (usually top 5000 for CSE Cat-1).
+4,Thapar Institute (TIET),Punjab,JEE Mains + Board Merit,95.0% - 97.5%,20000 - 60000,Has dedicated counseling for Board Marks. Cutoff fluctuates yearly.
+5,DA-IICT,Gujarat,JEE Mains,N/A,10000 - 16000,No board mark admission.
+6,Manipal (MAHE),Karnataka,MET (Manipal Entrance),N/A,N/A,Marks used only for eligibility.
+7,Amrita Vishwa Vidyapeetham,Tamil Nadu/Kerala,AEEE / JEE Mains,N/A,20000 - 45000,70% seats reserved for AEEE candidates.
+8,SSN College of Engineering,Tamil Nadu,TNEA (Class 12 Marks),98.5% - 99.5% (Cutoff Score),N/A,Admission is purely based on Board Marks (Maths+Phy+Chem).
+9,Jaypee (JIIT) Noida,Uttar Pradesh,JEE Mains + Board Merit,94.5% - 96.5%,45000 - 60000,Sec-62 campus has higher cutoffs than Sec-128.
+10,SASTRA Deemed University,Tamil Nadu,JEE Mains (25%) + Boards (75%),97.0%+,25000 - 40000,Uses a combined score calculation (Stream 1).
+11,LNMIIT Jaipur,Rajasthan,JEE Mains,N/A,25000 - 35000,No board mark quota.
+12,RV College of Engineering,Karnataka,KCET / COMEDK,N/A (Rank based),N/A,Top college in Bangalore. KCET checks boards but for Karnataka domicile only.
+13,BMS College of Engineering,Karnataka,KCET / COMEDK,N/A (Rank based),N/A,COMEDK does not use board marks.
+14,Ramaiah (MSRIT),Karnataka,KCET / COMEDK,N/A (Rank based),N/A,Entrance rank based only.
+15,PES University,Karnataka,PESSAT / KCET / JEE,N/A,N/A,PESSAT is the primary mode for All India candidates.
+16,SRM IST (Chennai),Tamil Nadu,SRMJEEE / JEE,N/A,N/A,Board marks used only if seats remain (rare for CSE).
+17,Shiv Nadar University (SNU),Uttar Pradesh,SNUSAT + Boards / JEE,90.0%+,80000 - 120000,Holistic review (Interview + Marks).
+18,Symbiosis (SIT),Maharashtra,SITEEE / JEE,N/A,N/A,Entrance based.
+19,Nirma University,Gujarat,JEE Mains (ACPC),N/A,40000 - 55000,All India seats filled via JEE Mains.
+20,Kalinga (KIIT),Odisha,KIITEE,N/A,N/A,Entrance based.
+21,Chandigarh University,Punjab,CUCET / Boards,85% - 90% (Scholarship based),N/A,Flexible criteria; Board marks largely determine scholarship slabs.
+22,LPU (Lovely Professional),Punjab,LPUNEST / Boards,80% - 90% (Scholarship based),N/A,Entrance/Scholarship based.
+23,UPES Dehradun,Uttarakhand,UPESEAT / Board / JEE,80% - 85%,100000+,Board marks can be used for non-exam pathway.
+24,Graphic Era University,Uttarakhand,Boards / JEE,85% - 92%,N/A,Direct admission based on 12th merit available.
+25,Sathyabama Institute,Tamil Nadu,SAEEE / Boards,80%+,N/A,Entrance preferred but board merit seats exist.
+26,Hindustan Institute (HITS),Tamil Nadu,HITSEEE / Boards,75%+,N/A,Liberal admission policy.
+27,Vels University,Tamil Nadu,VEE / Boards,70%+,N/A,Direct admission often available.
+28,SR University,Telangana,SRJEE / JEE / Boards,85%+,N/A,Private university with flexible admission.
+29,Maharaja Surajmal (MSIT),Delhi,IPU CET / JEE,N/A,60000 - 90000,Affiliated to GGSIPU. Admission via JEE rank counseling.
+30,Maharaja Agrasen (MAIT),Delhi,IPU CET / JEE,N/A,50000 - 80000,Affiliated to GGSIPU. Admission via JEE rank counseling.
+31,Bharati Vidyapeeth (BVP),Maharashtra,BVP CET,N/A,N/A,Entrance exam mandatory.
+32,MIT WPU (Pune),Maharashtra,MIT-WPU CET / JEE / MHT-CET,N/A,N/A,Entrance based.
+33,Vishwakarma (VIT Pune),Maharashtra,MHT-CET / JEE,N/A,40000 - 60000,State counseling.
+34,PCCOE Pune,Maharashtra,MHT-CET / JEE,N/A,60000 - 80000,State counseling.
+35,DJ Sanghvi,Maharashtra,MHT-CET / JEE,N/A,25000 - 45000,Top private college in Mumbai.
+36,KJ Somaiya,Maharashtra,PERA-CET / JEE / MHT-CET,N/A,50000 - 90000,Entrance based.
+37,Mukesh Patel (NMIMS),Maharashtra,NMIMS-CET,N/A,N/A,Entrance only.
+38,Haldia Institute of Tech,West Bengal,WBJEE / JEE,N/A,N/A,State entrance based.
+39,IEM Kolkata,West Bengal,WBJEE / JEE,N/A,N/A,State entrance based.
+40,Heritage Institute,West Bengal,WBJEE / JEE,N/A,N/A,State entrance based.
+41,CV Raman Global University,Odisha,CGET / JEE / OJEE,N/A,N/A,Entrance based.
+42,Silicon Institute of Tech,Odisha,OJEE / JEE,N/A,N/A,State counseling.
+43,ITER (SOA University),Odisha,SAAT / JEE,N/A,N/A,Entrance based.
+44,Chitkara University,Punjab,JEE / Boards,85%+,N/A,Board marks accepted for seat allocation.
+45,Galgotias College (GCET),Uttar Pradesh,UPTAC (JEE Mains),N/A,100000+,Counseling based on JEE.
+46,Galgotias University,Uttar Pradesh,GUEE / Boards / JEE,75%+,N/A,University has flexible board criteria.
+47,GL Bajaj,Uttar Pradesh,UPTAC (JEE Mains),N/A,150000+,Counseling based on JEE.
+48,ABES Engineering College,Uttar Pradesh,UPTAC (JEE Mains),N/A,150000+,Counseling based on JEE.
+49,JSS Noida,Uttar Pradesh,UPTAC (JEE Mains),N/A,70000 - 100000,Top AKTU affiliated private college.
+50,Ajay Kumar Garg (AKGEC),Uttar Pradesh,UPTAC (JEE Mains),N/A,100000+,Counseling based on JEE.
+51,NIET Greater Noida,Uttar Pradesh,UPTAC (JEE Mains),N/A,N/A,Counseling based on JEE.
+52,Bennett University,Uttar Pradesh,Boards / JEE / SAT,85% - 95%,150000+,Heavily considers Class 12 best of 3 subjects.
+53,Amity University (Noida),Uttar Pradesh,Amity JEE / Boards,85% - 90% (Non-Sponsored),N/A,Direct admission for 80%+ (varies by campus).
+54,Sharda University,Uttar Pradesh,SUAT / JEE / Boards,75%+,N/A,Entrance or Merit.
+55,Manav Rachna University,Haryana,MRNAT / JEE / Boards,70%+,N/A,Flexible criteria.
+56,NorthCap University (NCU),Haryana,JEE / Boards,80%+,N/A,Merit based on best of 3.
+57,BML Munjal University,Haryana,JEE / SAT / Boards,80%+,N/A,Profile based admission.
+58,SRM University (Sonepat),Haryana,SRMHCAT / JEE / Boards,70%+,N/A,Direct admission available.
+59,Vignan University,Andhra Pradesh,VSAT / JEE / Boards,85%+,N/A,Scholarships based on board marks.
+60,KL University,Andhra Pradesh,KLEEE / JEE / Boards,85%+,N/A,Scholarships based on board marks.
+61,Gitam University,Andhra/Karnataka,GAT / JEE,N/A,N/A,Entrance based.
+62,Jain University,Karnataka,JET,N/A,N/A,Entrance based.
+63,Alliance University,Karnataka,AUEET / JEE / Boards,70%+,N/A,Private university criteria.
+64,Reva University,Karnataka,REVA CET / KCET,N/A,N/A,Entrance based.
+65,Dayananda Sagar (DSCE),Karnataka,KCET / COMEDK,N/A,N/A,Entrance based.
+66,Bangalore Inst. of Tech,Karnataka,KCET / COMEDK,N/A,N/A,Entrance based.
+67,New Horizon (NHCE),Karnataka,KCET / Boards (Mgmt),75%+,N/A,Management quota uses boards.
+68,Nitte Meenakshi (NMIT),Karnataka,KCET / COMEDK,N/A,N/A,Entrance based.
+69,Bannari Amman (BIT),Tamil Nadu,TNEA,90% - 95% (Cutoff Score),N/A,TNEA counseling based.
+70,Kongu Engineering College,Tamil Nadu,TNEA,90% - 94% (Cutoff Score),N/A,TNEA counseling based.
+71,Kumaraguru (KCT),Tamil Nadu,TNEA,94% - 97% (Cutoff Score),N/A,TNEA counseling based.
+72,Sri Krishna (SKCET),Tamil Nadu,TNEA,92% - 96% (Cutoff Score),N/A,TNEA counseling based.
+73,Rajalakshmi Engg College,Tamil Nadu,TNEA,90% - 95% (Cutoff Score),N/A,TNEA counseling based.
+74,Sri Sairam Engg College,Tamil Nadu,TNEA,90% - 94% (Cutoff Score),N/A,TNEA counseling based.
+75,Mepco Schlenk,Tamil Nadu,TNEA,88% - 93% (Cutoff Score),N/A,TNEA counseling based.
+76,PSNA Dindigul,Tamil Nadu,TNEA,85% - 90% (Cutoff Score),N/A,TNEA counseling based.
+77,R.M.K Engineering,Tamil Nadu,TNEA,88% - 92% (Cutoff Score),N/A,TNEA counseling based.
+78,Easwari Engineering,Tamil Nadu,TNEA,88% - 93% (Cutoff Score),N/A,TNEA counseling based.
+79,Panimalar,Tamil Nadu,TNEA,85% - 90% (Cutoff Score),N/A,TNEA counseling based.
+80,St. Joseph's College,Tamil Nadu,TNEA,88% - 92% (Cutoff Score),N/A,TNEA counseling based.
+81,Crescent (BS Abdur Rahman),Tamil Nadu,CIEAT / Boards,75%+,N/A,Merit admission available.
+82,Karunya University,Tamil Nadu,KEE / Boards,75%+,N/A,Christian Minority / Merit.
+83,Noorul Islam,Tamil Nadu,NIUEE / Boards,60%+,N/A,Direct admission available.
+84,Periyar Maniammai,Tamil Nadu,Merit / Boards,60%+,N/A,Direct admission available.
+85,Saveetha Engineering,Tamil Nadu,TNEA / Boards,85%+,N/A,TNEA counseling / Management.
+86,Vel Tech University,Tamil Nadu,VTUEEE,N/A,N/A,Entrance based.
+87,ICFAI (Hyderabad),Telangana,ATIT / JEE,N/A,N/A,Entrance based.
+88,Mahindra University,Telangana,JEE Mains / SAT,N/A,25000 - 45000,New but high cutoff strictly on JEE/SAT.
+89,CBIT Hyderabad,Telangana,EAMCET / JEE (B-Cat),N/A,N/A,Top state college.
+90,VNR VJIET,Telangana,EAMCET / JEE (B-Cat),N/A,N/A,Top state college.
+91,Vasavi College,Telangana,EAMCET / JEE (B-Cat),N/A,N/A,Top state college.
+92,GRIET,Telangana,EAMCET,N/A,N/A,Top state college.
+93,CVR College,Telangana,EAMCET,N/A,N/A,Top state college.
+94,Muffakham Jah,Telangana,EAMCET,N/A,N/A,Minority college.
+95,G. Narayanamma (Women),Telangana,EAMCET,N/A,N/A,Women's college.
+96,Institute of Aero Engg,Telangana,EAMCET,N/A,N/A,State counseling.
+97,CMR Inst of Tech,Telangana,EAMCET,N/A,N/A,State counseling.
+98,Anurag University,Telangana,Anurag CET / EAMCET,N/A,N/A,Private University.
+99,Malla Reddy College,Telangana,EAMCET,N/A,N/A,State counseling.
+100,Vardhaman College,Telangana,EAMCET,N/A,N/A,State counseling.

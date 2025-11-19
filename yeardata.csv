@@ -1,0 +1,101 @@
+Rank,College_Name,State,Admission_Mode,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025(Proj)
+1,SSN College of Engineering,Tamil Nadu,TNEA (Merit),97.50,97.75,98.00,98.25,98.50,98.00,98.75,99.00,99.25,99.50,99.60
+2,Thapar Institute (TIET),Punjab,Board Merit Quota,95.00,95.50,96.00,96.50,97.00,96.50,97.50,98.00,98.33,98.67,98.80
+3,SASTRA Deemed University,Tamil Nadu,Stream 1 (Boards+JEE),96.00,96.20,96.50,96.80,97.00,97.20,97.50,97.80,98.00,98.20,98.40
+4,Jaypee (JIIT) Noida - Sec 62,Uttar Pradesh,Board Merit,94.00,94.50,95.00,95.50,96.00,95.50,96.00,96.50,96.80,97.00,97.20
+5,Shiv Nadar University (SNU),Uttar Pradesh,Boards + SNUSAT,92.00,92.50,93.00,93.50,94.00,94.00,95.00,95.50,96.00,96.50,97.00
+6,Sri Sivasubramaniya Nadar (Managed),Tamil Nadu,Management Quota,90.00,91.00,92.00,92.50,93.00,93.00,94.00,94.50,95.00,95.50,96.00
+7,Chennai Institute of Technology,Tamil Nadu,TNEA (Merit),88.00,89.00,90.50,92.00,93.50,94.00,95.50,96.50,97.50,98.00,98.20
+8,Sri Krishna (SKCET),Tamil Nadu,TNEA (Merit),91.00,91.50,92.00,92.50,93.00,93.50,94.50,95.00,95.50,96.00,96.30
+9,Kumaraguru (KCT),Tamil Nadu,TNEA (Merit),90.00,90.50,91.00,91.50,92.50,93.00,94.00,94.80,95.20,95.80,96.00
+10,Rajalakshmi Engineering College,Tamil Nadu,TNEA (Merit),89.00,89.50,90.00,91.00,91.50,92.00,93.00,93.50,94.00,94.50,95.00
+11,SVCE (Sri Venkateswara),Tamil Nadu,TNEA (Merit),90.00,90.50,91.00,91.50,92.00,92.50,93.00,93.50,94.00,94.50,95.00
+12,R.M.K Engineering College,Tamil Nadu,TNEA (Merit),88.00,88.50,89.00,90.00,90.50,91.00,91.50,92.00,92.50,93.00,93.50
+13,Jaypee (JIIT) Noida - Sec 128,Uttar Pradesh,Board Merit,90.00,90.50,91.00,91.50,92.00,91.50,92.50,93.00,93.50,94.00,94.50
+14,Amity University (Noida),Uttar Pradesh,Direct Merit,88.00,88.00,89.00,89.00,90.00,90.00,91.00,92.00,92.50,93.00,93.50
+15,Panimalar Engineering College,Tamil Nadu,TNEA (Merit),86.00,87.00,87.50,88.00,88.50,89.00,89.50,90.00,90.50,91.00,91.50
+16,Easwari Engineering College,Tamil Nadu,TNEA (Merit),87.00,87.50,88.00,88.50,89.00,89.50,90.00,90.50,91.00,91.50,92.00
+17,St. Joseph's College of Engg,Tamil Nadu,TNEA (Merit),88.00,88.50,89.00,89.50,90.00,90.00,90.50,91.00,91.50,92.00,92.50
+18,Mepco Schlenk Engineering,Tamil Nadu,TNEA (Merit),89.00,89.00,89.50,90.00,90.00,89.00,90.50,91.00,91.50,92.00,92.50
+19,Chitkara University,Punjab,Merit Allocation,85.00,85.50,86.00,86.50,87.00,88.00,89.00,89.50,90.00,90.50,91.00
+20,Graphic Era University,Uttarakhand,Direct Merit,82.00,83.00,84.00,85.00,86.00,87.00,88.00,89.00,89.50,90.00,90.50
+21,Kongu Engineering College,Tamil Nadu,TNEA (Merit),85.00,86.00,86.50,87.00,88.00,88.50,89.00,89.50,90.00,90.50,91.00
+22,Bannari Amman Institute,Tamil Nadu,TNEA (Merit),86.00,87.00,88.00,89.00,90.00,90.50,91.50,92.50,93.00,93.50,94.00
+23,Bennett University,Uttar Pradesh,Best of 3 Boards,70.00,72.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00
+24,Chandigarh University,Punjab,Scholarship/Merit,70.00,73.00,75.00,77.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00
+25,Lovely Professional (LPU),Punjab,Scholarship/Merit,70.00,72.00,75.00,78.00,80.00,80.00,82.00,84.00,85.00,86.00,87.00
+26,Sathyabama Institute,Tamil Nadu,Merit/Direct,78.00,79.00,80.00,82.00,84.00,85.00,86.00,87.00,88.00,88.50,89.00
+2To,SRM Easwari (Management),Tamil Nadu,Management Quota,75.00,76.00,78.00,80.00,82.00,83.00,84.00,85.00,86.00,87.00,88.00
+28,NorthCap University (NCU),Haryana,Merit Best of 3,80.00,81.00,82.00,83.00,84.00,84.50,85.00,86.00,86.50,87.00,87.50
+29,Jaypee (JUIT) Waknaghat,Himachal Pradesh,Board Merit,82.00,83.00,84.00,85.00,86.00,85.00,86.00,87.00,87.50,88.00,88.50
+30,Jaypee (JUET) Guna,Madhya Pradesh,Board Merit,78.00,79.00,80.00,81.00,82.00,82.00,83.00,84.00,84.50,85.00,85.50
+31,Vignan University,Andhra Pradesh,Scholarship Merit,80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00,88.00,88.50,89.00
+32,KL University,Andhra Pradesh,Direct/Merit,82.00,83.00,84.00,85.00,86.00,86.50,87.00,88.00,88.50,89.00,89.50
+33,Hindustan (HITS),Tamil Nadu,Direct/Merit,70.00,72.00,74.00,75.00,76.00,78.00,80.00,82.00,83.00,84.00,85.00
+34,Galgotias University,Uttar Pradesh,Merit/Direct,72.00,74.00,76.00,78.00,80.00,81.00,83.00,85.00,86.00,87.00,88.00
+35,Sharda University,Uttar Pradesh,Merit/Direct,70.00,72.00,74.00,76.00,78.00,80.00,82.00,83.00,84.00,85.00,86.00
+36,Crescent (BS Abdur Rahman),Tamil Nadu,Merit,75.00,76.00,78.00,80.00,82.00,83.00,84.00,85.00,86.00,87.00,87.50
+37,Vels University,Tamil Nadu,Direct,65.00,68.00,70.00,72.00,74.00,75.00,76.00,78.00,79.00,80.00,81.00
+38,SRM University (Sonepat),Haryana,Merit,70.00,72.00,74.00,76.00,78.00,80.00,82.00,83.00,84.00,85.00,86.00
+39,Manav Rachna University,Haryana,Merit,72.00,74.00,76.00,78.00,80.00,81.00,82.00,83.00,84.00,85.00,86.00
+40,PSNA College,Tamil Nadu,TNEA (Merit),80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00,88.00,88.50,89.00
+4A,Sri Sairam Engineering,Tamil Nadu,TNEA (Merit),84.00,85.00,86.00,87.00,88.00,89.00,90.00,91.00,91.50,92.00,92.50
+42,Saveetha Engineering,Tamil Nadu,TNEA/Merit,82.00,83.00,84.00,85.00,86.00,87.00,88.00,89.00,90.00,91.00,91.50
+43,Karunya University,Tamil Nadu,Christian Min/Merit,75.00,76.00,78.00,80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00
+44,Alliance University,Karnataka,Merit/Direct,70.00,72.00,74.00,75.00,76.00,78.00,80.00,81.00,82.00,83.00,84.00
+45,UPES Dehradun,Uttarakhand,Non-Exam Pathway,80.00,80.00,80.00,80.00,80.00,80.00,80.00,80.00,82.00,83.00,84.00
+46,New Horizon (NHCE),Karnataka,Management Quota,70.00,72.00,74.00,75.00,77.00,78.00,80.00,82.00,83.00,84.00,85.00
+47,BML Munjal University,Haryana,Merit,75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00
+48,Nitte Meenakshi (Mgmt),Karnataka,Management Quota,68.00,70.00,72.00,74.00,75.00,76.00,78.00,80.00,81.00,82.00,83.00
+49,DIT University,Uttarakhand,Merit,75.00,76.00,78.00,80.00,82.00,83.00,84.00,85.00,86.00,87.00,87.50
+50,Quantum University,Uttarakhand,Direct,60.00,62.00,64.00,65.00,68.00,70.00,72.00,74.00,75.00,76.00,77.00
+51,Uttaranchal University,Uttarakhand,Merit,65.00,67.00,69.00,70.00,72.00,74.00,75.00,76.00,77.00,78.00,79.00
+52,Vel Tech University,Tamil Nadu,Direct/Merit,70.00,71.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00
+53,Bharath University,Tamil Nadu,Direct,60.00,60.00,62.00,64.00,65.00,66.00,68.00,70.00,72.00,74.00,75.00
+54,Dr. MGR University,Tamil Nadu,Direct,60.00,61.00,62.00,63.00,65.00,66.00,68.00,70.00,71.00,72.00,73.00
+55,Periyar Maniammai,Tamil Nadu,Merit,62.00,63.00,65.00,66.00,68.00,70.00,72.00,73.00,74.00,75.00,76.00
+56,Noorul Islam,Tamil Nadu,Merit,60.00,61.00,62.00,64.00,65.00,66.00,68.00,70.00,71.00,72.00,73.00
+57,Velammal Engineering,Tamil Nadu,TNEA (Merit),82.00,83.00,84.00,85.00,86.00,87.00,88.00,89.00,90.00,90.50,91.00
+58,Meenakshi Sundararajan,Tamil Nadu,TNEA (Merit),80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00,88.00,88.50,89.00
+59,Sri Ramakrishna Engg,Tamil Nadu,TNEA (Merit),80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00,88.00,88.50,89.00
+60,KCG College of Tech,Tamil Nadu,TNEA (Merit),78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00,88.00
+61,Sona College of Tech,Tamil Nadu,TNEA (Merit),78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00,88.00
+62,Adhiyamaan College,Tamil Nadu,TNEA (Merit),75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00
+63,Amity University (Gurgaon),Haryana,Direct Merit,80.00,81.00,82.00,83.00,84.00,84.00,85.00,86.00,87.00,87.50,88.00
+64,Amity University (Jaipur),Rajasthan,Direct Merit,75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00,83.00,83.50,84.00
+65,Manipal University (Jaipur),Rajasthan,Direct/Merit (Non-MET),75.00,76.00,78.00,80.00,81.00,82.00,83.00,84.00,85.00,86.00,87.00
+66,Symbiosis (Indore/Nagpur),MP/Maharashtra,Merit (Vacant Seats),72.00,74.00,75.00,76.00,78.00,79.00,80.00,81.00,82.00,83.00,84.00
+67,JK Lakshmipat University,Rajasthan,Merit,70.00,71.00,72.00,73.00,74.00,75.00,76.00,78.00,79.00,80.00,81.00
+68,Poornima University,Rajasthan,Merit,65.00,66.00,68.00,69.00,70.00,71.00,72.00,73.00,74.00,75.00,76.00
+69,JECRC University,Rajasthan,Merit,75.00,76.00,78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00,86.00
+70,IILM University (Gurugram),Haryana,Merit,68.00,70.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00
+71,Sushant University,Haryana,Merit,65.00,67.00,68.00,70.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00
+72,G D Goenka University,Haryana,Merit,65.00,67.00,68.00,70.00,71.00,72.00,74.00,75.00,76.00,77.00,78.00
+73,K.R. Mangalam University,Haryana,Merit,65.00,66.00,67.00,68.00,69.00,70.00,71.00,72.00,73.00,74.00,75.00
+74,NIET Greater Noida,Uttar Pradesh,Mgmt Quota/Merit,75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00
+75,GNIOT Greater Noida,Uttar Pradesh,Mgmt Quota/Merit,65.00,66.00,67.00,68.00,69.00,70.00,71.00,72.00,73.00,74.00,75.00
+76,Mangalmay Institute,Uttar Pradesh,Merit,60.00,61.00,62.00,63.00,64.00,65.00,66.00,68.00,69.00,70.00,71.00
+77,IMS Engineering College,Uttar Pradesh,Mgmt Quota/Merit,70.00,71.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00
+78,Invertis University,Uttar Pradesh,Merit,60.00,61.00,62.00,63.00,65.00,66.00,67.00,68.00,69.00,70.00,71.00
+79,Teerthanker Mahaveer (TMU),Uttar Pradesh,Merit,55.00,56.00,58.00,60.00,62.00,63.00,64.00,65.00,66.00,67.00,68.00
+80,GLA University,Uttar Pradesh,Merit,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00
+81,Dayananda Sagar Univ (New),Karnataka,DSU-SAT / Merit,70.00,72.00,74.00,75.00,76.00,78.00,80.00,82.00,83.00,84.00,85.00
+82,Presidency University,Karnataka,Merit,70.00,71.00,72.00,73.00,74.00,75.00,76.00,78.00,79.00,80.00,81.00
+83,CMR University,Karnataka,Merit,68.00,70.00,71.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00
+84,Reva University,Karnataka,Merit (Mgmt),72.00,73.00,74.00,75.00,76.00,77.00,78.00,80.00,81.00,82.00,83.00
+85,Jain University,Karnataka,Merit (Non-JET),75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00
+86,Medi-Caps University,Madhya Pradesh,Merit,70.00,71.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00
+87,Sage University,Madhya Pradesh,Merit,55.00,57.00,59.00,60.00,62.00,63.00,65.00,66.00,67.00,68.00,69.00
+88,Renaissance University,Madhya Pradesh,Merit,55.00,56.00,58.00,60.00,61.00,62.00,63.00,64.00,65.00,66.00,67.00
+89,Oriental University,Madhya Pradesh,Merit,60.00,61.00,62.00,63.00,64.00,65.00,66.00,67.00,68.00,69.00,70.00
+90,Indus University,Gujarat,Merit/Mgmt,65.00,66.00,68.00,69.00,70.00,71.00,72.00,73.00,74.00,75.00,76.00
+91,Parul University,Gujarat,Merit,60.00,62.00,64.00,65.00,68.00,70.00,72.00,74.00,75.00,76.00,77.00
+92,Marwadi University,Gujarat,Merit,60.00,61.00,63.00,65.00,66.00,68.00,70.00,72.00,73.00,74.00,75.00
+93,Ganpat University,Gujarat,Merit,62.00,63.00,64.00,65.00,66.00,68.00,70.00,71.00,72.00,73.00,74.00
+94,MIT ADT (Pune),Maharashtra,Merit/Mgmt,75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00,83.00,84.00,85.00
+95,Vishwakarma University,Maharashtra,Merit,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00,81.00,82.00
+96,Sandip University,Maharashtra,Merit,60.00,62.00,64.00,65.00,66.00,67.00,68.00,70.00,71.00,72.00,73.00
+97,DY Patil Int. University,Maharashtra,Merit,70.00,71.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00,80.00
+98,Ajinkya DY Patil University,Maharashtra,Merit,68.00,70.00,71.00,72.00,73.00,74.00,75.00,76.00,77.00,78.00,79.00
+99,Sanjay Ghodawat University,Maharashtra,Merit,60.00,62.00,63.00,65.00,66.00,67.00,68.00,69.00,70.00,71.00,72.00
+100,Assam Don Bosco University,Assam,Merit,60.00,61.00,62.00,63.00,64.00,65.00,66.00,67.00,68.00,69.00,70.00
